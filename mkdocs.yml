@@ -64,6 +64,8 @@ markdown_extensions:
       pygments_lang_class: true
       anchor_linenums: false
   - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
 
 not_in_nav: |
   /index.md
@@ -125,3 +127,4 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js

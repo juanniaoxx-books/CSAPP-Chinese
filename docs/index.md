@@ -24,7 +24,7 @@ hide:
 </div>
 <div class="cover-stats">
 <!-- STATS:START -->
-<span><b>12</b> 章</span><span><b>90</b> 节</span><span><b>30.6</b> 万字</span><span><b>288</b> 幅插图</span><span><b>75</b> 张表格</span>
+<span><b>12</b> 章</span><span><b>102</b> 节</span><span><b>31.5</b> 万字</span><span><b>295</b> 幅插图</span><span><b>75</b> 张表格</span>
 <!-- STATS:END -->
 </div>
 <div class="cover-actions">
