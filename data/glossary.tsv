@@ -1,0 +1,98 @@
+en	zh	note	chapter
+abstraction	抽象		1
+adapter	适配器		1
+Amdahl's law	阿姆达尔定律	C 片	1
+application program	应用程序		1
+application program interface (API)	应用程序接口	C 片	1
+arithmetic/logic unit (ALU)	算术/逻辑单元		1
+assembler	汇编器		1
+assembly language	汇编语言		1
+binary file	二进制文件		1
+bit	比特		1
+buffer overflow	缓冲区溢出	A 片 p38 首现	1
+bus	总线		1
+byte	字节		1
+cache	高速缓存		1
+cache memory	高速缓存		1
+central processing unit (CPU)	中央处理单元		1
+clock cycle	时钟周期	C 片	1
+compilation system	编译系统		1
+compiler	编译器		1
+compiler driver	编译器驱动程序		1
+concurrency	并发	A 片 p38 首现	1
+context	上下文		1
+context switching	上下文切换		1
+control flow	控制流		1
+controller	控制器		1
+direct memory access (DMA)	直接内存访问		1
+display device	显示设备		1
+dynamic library	动态库		1
+dynamic linking	动态链接	C 片	1
+dynamic random access memory (DRAM)	动态随机存取存储器		1
+executable	可执行文件		1
+executable object file	可执行目标文件		1
+executable object program	可执行目标程序		1
+file	文件		1
+global variable	全局变量		1
+hardware	硬件		1
+header file	头文件		1
+heap	堆		1
+hyperthreading	超线程	C 片	1
+input/output (I/O)	输入/输出		1
+instruction set architecture	指令集体系结构		1
+instruction-level parallelism	指令级并行	C 片	1
+integrated circuit	集成电路	C 片	1
+kernel	内核		1
+kernel virtual memory	内核虚拟内存	C 片	1
+linker	链接器		1
+locality	局部性		1
+machine instruction	机器指令		1
+main memory	主存		1
+memory hierarchy	存储器层次结构		1
+microarchitecture	微体系结构		1
+motherboard	主板		1
+multi-threading	多线程		1
+multicore	多核		1
+multiprocessing	多处理	C 片	1
+multiprocessor	多处理器		1
+network adapter	网络适配器	C 片	1
+object file	目标文件		1
+operating system	操作系统		1
+overhead	开销		1
+parallelism	并行	C 片	1
+pipelining	流水线	C 片	1
+preprocessor	预处理器		1
+process	进程		1
+program code and data	程序代码和数据		1
+program counter (PC)	程序计数器		1
+register	寄存器		1
+register file	寄存器文件		1
+relocatable object program	可重定位目标程序		1
+run-time heap	运行时堆		1
+shared library	共享库	C 片	1
+simultaneous multi-threading	同时多线程	C 片	1
+single-instruction, multiple-data (SIMD)	单指令、多数据（SIMD）	C 片	1
+single-precision floating-point numbers	单精度浮点数	C 片	1
+source file	源文件		1
+source program	源程序		1
+speedup	加速比	C 片	1
+static library	静态库		1
+static random access memory (SRAM)	静态随机访问存储器		1
+static variable	静态变量		1
+superscalar	超标量	C 片	1
+system call	系统调用		1
+system software	系统软件		1
+text file	文本文件		1
+thread	线程		1
+thread-level concurrency	线程级并发	C 片	1
+thread-level parallelism	线程级并行	C 片	1
+time-sharing	分时	C 片	1
+uniprocessor	单处理器		1
+user stack	用户栈	C 片	1
+vector data type	向量数据类型	C 片	1
+virtual address space	虚拟地址空间		1
+virtual machine	虚拟机	C 片	1
+virtual memory	虚拟内存		1
+word	字		1
+word size	字长		1
+World Wide Web	万维网	C 片	1

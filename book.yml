@@ -1,0 +1,26 @@
+book:
+  title: 深入理解计算机系统
+  en_title: "Computer Systems: A Programmer's Perspective"
+  edition: 第三版
+  authors: "Randal E. Bryant、David R. O'Hallaron"
+  publisher: Pearson, 2016
+  site_url: https://juanniaoxx-books.github.io/CSAPP-Chinese/
+  repo: https://github.com/juanniaoxx-books/CSAPP-Chinese
+volumes:
+  - {label: "导览", zh: 计算机系统漫游, en: A Tour of Computer Systems}
+  - {label: "第1卷", zh: 程序结构与执行, en: Program Structure and Execution}
+  - {label: "第2卷", zh: 在系统上运行程序, en: Running Programs on a System}
+  - {label: "第3卷", zh: 程序间的交互与通信, en: Interaction and Communication between Programs}
+chapters:
+  - {num: 1, src: c1.md, vol: 0, zh: 计算机系统漫游, en: "A Tour of Computer Systems"}
+  - {num: 2, src: c2.md, vol: 1, zh: 信息的表示与处理, en: "Representing and Manipulating Information"}
+  - {num: 3, src: c3.md, vol: 1, zh: 程序的机器级表示, en: "Machine-Level Representation of Programs"}
+  - {num: 4, src: c4.md, vol: 1, zh: 处理器体系结构, en: "Processor Architecture"}
+  - {num: 5, src: c5.md, vol: 1, zh: 优化程序性能, en: "Optimizing Program Performance"}
+  - {num: 6, src: c6.md, vol: 1, zh: 存储器层次结构, en: "The Memory Hierarchy"}
+  - {num: 7, src: c7.md, vol: 2, zh: 链接, en: "Linking"}
+  - {num: 8, src: c8.md, vol: 2, zh: 异常控制流, en: "Exceptional Control Flow"}
+  - {num: 9, src: c9.md, vol: 2, zh: 虚拟内存, en: "Virtual Memory"}
+  - {num: 10, src: c10.md, vol: 3, zh: 系统级 I/O, en: "System-Level I/O"}
+  - {num: 11, src: c11.md, vol: 3, zh: 网络编程, en: "Network Programming"}
+  - {num: 12, src: c12.md, vol: 3, zh: 并发编程, en: "Concurrent Programming"}
