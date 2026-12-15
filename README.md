@@ -9,7 +9,7 @@
 ## 收录范围
 
 - **保留**：第 1–12 章正文、小节标题、旁注（Aside）、Summary、Bibliographic Notes、插图与代码清单。
-- **不译**：Preface、Perface、第 VII 部分之外的原文前言、Practice Problems、Homework Problems、Solutions to Practice Problems、Bibliography。
+- **不译**：Preface、Practice Problems、Homework Problems、Solutions to Practice Problems、Bibliography。
 - 习题在正文中的交叉引用（如「见习题 2.10」）按原文保留，但不收录题目本身。
 
 ## 翻译与排版约定
