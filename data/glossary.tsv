@@ -8,8 +8,12 @@ arithmetic/logic unit (ALU)	算术/逻辑单元		1
 assembler	汇编器		1
 assembler directive	汇编器伪指令		4
 assembly language	汇编语言		1
+asymptotic inefficiency	渐近低效性	B 片	5
+average load	平均负载	F 片	5
+bigram	二元组	F 片	5
 binary file	二进制文件		1
 bit	比特		1
+bounds checking	边界检查	B 片	5
 branch prediction	分支预测		4
 bubble	气泡		4
 buffer overflow	缓冲区溢出	A 片 p38 首现	1
@@ -17,25 +21,35 @@ bus	总线		1
 byte	字节		1
 cache	高速缓存		1
 cache memory	高速缓存		1
+calling history	调用历史	F 片	5
+capacity	容量	C 片	5
 case expression	case 表达式		4
 central processing unit (CPU)	中央处理单元		1
 clock cycle	时钟周期	C 片	1
 clock signal	时钟信号		4
 clocked register	时钟寄存器		4
+code motion	代码移动	B 片	5
+code profiler	代码剖析器	F 片	5
 combinational circuit	组合电路		4
 combinational logic	组合逻辑		4
 compilation system	编译系统		1
 compiler	编译器		1
 compiler driver	编译器驱动程序		1
 concurrency	并发	A 片 p38 首现	1
+conditional data transfer	条件数据传送	F 片	5
+conditional move	条件传送	E 片	5
 context	上下文		1
 context switching	上下文切换		1
 control flow	控制流		1
 control hazard	控制冒险		4
 controller	控制器		1
+critical path	关键路径	C 片	5
+data cache	数据高速缓存	C 片	5
+data flow	数据流	C 片	5
 data forwarding	数据转发		4
 data hazard	数据冒险		4
 data word	数据字		4
+data-flow graph	数据流图	C 片	5
 direct memory access (DMA)	直接内存访问		1
 display device	显示设备		1
 dynamic library	动态库		1
@@ -48,26 +62,40 @@ exceptional control flow	异常控制流		4
 executable	可执行文件		1
 executable object file	可执行目标文件		1
 executable object program	可执行目标程序		1
+execution unit	执行单元	B 片	5
 file	文件		1
+flush	冲刷	C 片	5
 forwarding	转发		4
+fully pipelined	完全流水线化	C 片	5
+functional unit	功能单元	C 片	5
 global variable	全局变量		1
 hardware	硬件		1
 hardware control language	硬件控制语言		4
 hardware description language	硬件描述语言		4
 hardware register	硬件寄存器		4
+hash bucket	哈希桶	F 片	5
+hash function	哈希函数	F 片	5
+hash table	哈希表	F 片	5
 hazard	冒险		4
 header file	头文件		1
 heap	堆		1
 hyperthreading	超线程	C 片	1
+identity element	单位元素	B 片	5
 input/output (I/O)	输入/输出		1
+instruction cache	指令高速缓存	B 片	5
+instruction control unit	指令控制单元	B 片	5
 instruction set architecture	指令集体系结构		1
 instruction set simulator	指令集模拟器		4
 instruction squashing	指令冲刷		4
 instruction-level parallelism	指令级并行	C 片	1
+instrumentation code	插桩代码	F 片	5
 integrated circuit	集成电路	C 片	1
+interval counting	间隔计数	F 片	5
+issue time	发射时间	C 片	5
 kernel	内核		1
 kernel virtual memory	内核虚拟内存	C 片	1
 latency	延迟		4
+latency bound	延迟界限	B 片	5
 linker	链接器		1
 load interlock	加载互锁		4
 load/store architecture	加载/存储体系结构		4
@@ -75,11 +103,15 @@ load/use hazard	加载/使用冒险		4
 locality	局部性		1
 logic gate	逻辑门		4
 logic synthesis	逻辑综合		4
+loop register	循环寄存器	C 片	5
 machine instruction	机器指令		1
 main memory	主存		1
+memory aliasing	内存别名	B 片	5
 memory element	存储元件		4
 memory hierarchy	存储器层次结构		1
 microarchitecture	微体系结构		1
+microoperation	微操作	C 片	5
+misprediction penalty	预测错误惩罚	E 片	5
 motherboard	主板		1
 multi-threading	多线程		1
 multicore	多核		1
@@ -101,11 +133,17 @@ primary input	主输入		4
 process	进程		1
 program code and data	程序代码和数据		1
 program counter (PC)	程序计数器		1
+program profiling	程序剖析	F 片	5
 program register	程序寄存器		4
 random access memory	随机存取存储器		4
+read-only	只读	C 片	5
 register	寄存器		1
 register file	寄存器文件		1
+register renaming	寄存器重命名	C 片	5
+register spilling	寄存器溢出	E 片	5
 relocatable object program	可重定位目标程序		1
+retire	退休	C 片	5
+retirement unit	退休单元	C 片	5
 run-time heap	运行时堆		1
 self-modifying code	自修改代码		4
 sequential circuit	时序电路		4
@@ -117,12 +155,14 @@ single-instruction, multiple-data (SIMD)	单指令、多数据（SIMD）	C 片	1
 single-precision floating-point numbers	单精度浮点数	C 片	1
 source file	源文件		1
 source program	源程序		1
+speculative execution	投机执行	C 片	5
 speedup	加速比	C 片	1
 stage	阶段		4
 stall	停顿		4
 static library	静态库		1
 static random access memory (SRAM)	静态随机访问存储器		1
 static variable	静态变量		1
+store buffer	存储缓冲	F 片	5
 superscalar	超标量	C 片	1
 system call	系统调用		1
 system software	系统软件		1
@@ -131,6 +171,7 @@ thread	线程		1
 thread-level concurrency	线程级并发	C 片	1
 thread-level parallelism	线程级并行	C 片	1
 throughput	吞吐量		4
+throughput bound	吞吐量界限	B 片	5
 time-sharing	分时	C 片	1
 uniprocessor	单处理器		1
 user stack	用户栈	C 片	1
@@ -142,3 +183,6 @@ word	字		1
 word size	字长		1
 word-level	字级		4
 World Wide Web	万维网	C 片	1
+wrapper function	包装函数	F 片	5
+write-only	只写	C 片	5
+write/read dependency	写/读依赖	F 片	5
