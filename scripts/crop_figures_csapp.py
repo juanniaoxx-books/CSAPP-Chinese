@@ -193,10 +193,9 @@ def main():
                             sel.append(it)
                             selids.add(id(it))
                     cands["beside"] = (0, 0, sel)
-            if not cands:
-                cl = pick_cluster(pool, cap, "right")
-                if cl:
-                    cands["right"] = cl
+            cl = pick_cluster(pool, cap, "right")
+            if cl:
+                cands["right"] = cl
             cl = pick_cluster(pool, cap, "above")
             if cl:
                 cands["above"] = cl
