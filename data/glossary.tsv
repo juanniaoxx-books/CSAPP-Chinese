@@ -4,23 +4,31 @@ adapter	适配器		1
 Amdahl's law	阿姆达尔定律	C 片	1
 application program	应用程序		1
 application program interface (API)	应用程序接口	C 片	1
+areal density	面密度	A 片	6
 arithmetic/logic unit (ALU)	算术/逻辑单元		1
 assembler	汇编器		1
 assembler directive	汇编器伪指令		4
 assembly language	汇编语言		1
+associative memory	相联存储器	D 片	6
+associativity	相联度	E 片	6
 asymptotic inefficiency	渐近低效性	B 片	5
 average load	平均负载	F 片	5
 bigram	二元组	F 片	5
 binary file	二进制文件		1
 bit	比特		1
+block offset bit	块偏移位	D 片	6
 bounds checking	边界检查	B 片	5
 branch prediction	分支预测		4
 bubble	气泡		4
 buffer overflow	缓冲区溢出	A 片 p38 首现	1
 bus	总线		1
+bus transaction	总线事务	A 片	6
 byte	字节		1
 cache	高速缓存		1
+cache line	高速缓存行	D 片	6
 cache memory	高速缓存		1
+cache set	高速缓存组	D 片	6
+cache-friendly	高速缓存友好的	E 片	6
 calling history	调用历史	F 片	5
 capacity	容量	C 片	5
 case expression	case 表达式		4
@@ -30,6 +38,7 @@ clock signal	时钟信号		4
 clocked register	时钟寄存器		4
 code motion	代码移动	B 片	5
 code profiler	代码剖析器	F 片	5
+column access strobe (CAS)	列访问选通	A 片	6
 combinational circuit	组合电路		4
 combinational logic	组合逻辑		4
 compilation system	编译系统		1
@@ -38,12 +47,16 @@ compiler driver	编译器驱动程序		1
 concurrency	并发	A 片 p38 首现	1
 conditional data transfer	条件数据传送	F 片	5
 conditional move	条件传送	E 片	5
+conflict miss	冲突缺失	D 片	6
 context	上下文		1
 context switching	上下文切换		1
 control flow	控制流		1
 control hazard	控制冒险		4
 controller	控制器		1
+conventional memory	常规存储器	D 片	6
 critical path	关键路径	C 片	5
+cylinder	柱面	A 片	6
+d-cache	数据高速缓存	E 片	6
 data cache	数据高速缓存	C 片	5
 data flow	数据流	C 片	5
 data forwarding	数据转发		4
@@ -51,10 +64,18 @@ data hazard	数据冒险		4
 data word	数据字		4
 data-flow graph	数据流图	C 片	5
 direct memory access (DMA)	直接内存访问		1
+direct-mapped cache	直接映射高速缓存	D 片	6
+dirty bit	脏位	E 片	6
+disk drive	磁盘驱动器	A 片	6
 display device	显示设备		1
+double data-rate synchronous DRAM (DDR SDRAM)	双倍数据速率同步 DRAM	A 片	6
+dual inline memory module (DIMM)	双列直插内存模块	A 片	6
 dynamic library	动态库		1
 dynamic linking	动态链接	C 片	1
 dynamic random access memory (DRAM)	动态随机存取存储器		1
+E-way set associative cache	E 路组相联高速缓存	D 片	6
+electrically erasable PROM (EEPROM)	电可擦除 PROM	A 片	6
+erasable programmable ROM (EPROM)	可擦除可编程 ROM	A 片	6
 excepting instruction	异常指令		4
 exception	异常		4
 exception handler	异常处理程序		4
@@ -63,15 +84,22 @@ executable	可执行文件		1
 executable object file	可执行目标文件		1
 executable object program	可执行目标程序		1
 execution unit	执行单元	B 片	5
+extended data out DRAM (EDO DRAM)	扩展数据输出 DRAM	A 片	6
+fast page mode DRAM (FPM DRAM)	快页模式 DRAM	A 片	6
 file	文件		1
+firmware	固件	A 片	6
+flash memory	闪存	A 片	6
 flush	冲刷	C 片	5
 forwarding	转发		4
+fully associative cache	全相联高速缓存	D 片	6
 fully pipelined	完全流水线化	C 片	5
 functional unit	功能单元	C 片	5
+gap	间隙	A 片	6
 global variable	全局变量		1
 hardware	硬件		1
 hardware control language	硬件控制语言		4
 hardware description language	硬件描述语言		4
+hardware prefetching	硬件预取	E 片	6
 hardware register	硬件寄存器		4
 hash bucket	哈希桶	F 片	5
 hash function	哈希函数	F 片	5
@@ -79,7 +107,11 @@ hash table	哈希表	F 片	5
 hazard	冒险		4
 header file	头文件		1
 heap	堆		1
+hit rate	命中率	E 片	6
+hit time	命中时间	E 片	6
 hyperthreading	超线程	C 片	1
+i-cache	指令高速缓存	E 片	6
+I/O bridge	I/O 桥	A 片	6
 identity element	单位元素	B 片	5
 input/output (I/O)	输入/输出		1
 instruction cache	指令高速缓存	B 片	5
@@ -96,6 +128,8 @@ kernel	内核		1
 kernel virtual memory	内核虚拟内存	C 片	1
 latency	延迟		4
 latency bound	延迟界限	B 片	5
+least frequently used (LFU)	最不经常使用	D 片	6
+least recently used (LRU)	最近最少使用	D 片	6
 linker	链接器		1
 load interlock	加载互锁		4
 load/store architecture	加载/存储体系结构		4
@@ -107,11 +141,16 @@ loop register	循环寄存器	C 片	5
 machine instruction	机器指令		1
 main memory	主存		1
 memory aliasing	内存别名	B 片	5
+memory controller	内存控制器	A 片	6
 memory element	存储元件		4
 memory hierarchy	存储器层次结构		1
+memory module	内存模块	A 片	6
+memory mountain	存储器山	E 片	6
 microarchitecture	微体系结构		1
 microoperation	微操作	C 片	5
 misprediction penalty	预测错误惩罚	E 片	5
+miss penalty	缺失代价	E 片	6
+miss rate	缺失率	E 片	6
 motherboard	主板		1
 multi-threading	多线程		1
 multicore	多核		1
@@ -119,15 +158,19 @@ multiplexor	多路选择器		4
 multiprocessing	多处理	C 片	1
 multiprocessor	多处理器		1
 network adapter	网络适配器	C 片	1
+no-write-allocate	非写分配	E 片	6
+nonvolatile memory	非易失性存储器	A 片	6
 object file	目标文件		1
 operating system	操作系统		1
 overhead	开销		1
+padding	填充	D 片	6
 parallelism	并行	C 片	1
 pipeline	流水线		4
 pipeline control	流水线控制		4
 pipeline control logic	流水线控制逻辑		4
 pipeline register	流水线寄存器		4
 pipelining	流水线	C 片	1
+platter	盘片	A 片	6
 preprocessor	预处理器		1
 primary input	主输入		4
 process	进程		1
@@ -135,8 +178,13 @@ program code and data	程序代码和数据		1
 program counter (PC)	程序计数器		1
 program profiling	程序剖析	F 片	5
 program register	程序寄存器		4
+programmable ROM (PROM)	可编程 ROM	A 片	6
 random access memory	随机存取存储器		4
+read bandwidth	读带宽	E 片	6
+read throughput	读吞吐量	E 片	6
 read-only	只读	C 片	5
+read-only memory (ROM)	只读存储器	A 片	6
+recording density	记录密度	A 片	6
 register	寄存器		1
 register file	寄存器文件		1
 register renaming	寄存器重命名	C 片	5
@@ -144,38 +192,57 @@ register spilling	寄存器溢出	E 片	5
 relocatable object program	可重定位目标程序		1
 retire	退休	C 片	5
 retirement unit	退休单元	C 片	5
+rotating disk	旋转磁盘	A 片	6
+row access strobe (RAS)	行访问选通	A 片	6
+row buffer	行缓冲区	A 片	6
 run-time heap	运行时堆		1
+sector	扇区	A 片	6
 self-modifying code	自修改代码		4
 sequential circuit	时序电路		4
 sequential implementation	顺序实现		4
+set associative cache	组相联高速缓存	D 片	6
+set index bit	组索引位	D 片	6
 set membership	集合成员关系		4
 shared library	共享库	C 片	1
 simultaneous multi-threading	同时多线程	C 片	1
 single-instruction, multiple-data (SIMD)	单指令、多数据（SIMD）	C 片	1
 single-precision floating-point numbers	单精度浮点数	C 片	1
+solid state disk (SSD)	固态硬盘	A 片	6
 source file	源文件		1
 source program	源程序		1
 speculative execution	投机执行	C 片	5
 speedup	加速比	C 片	1
+spindle	主轴	A 片	6
 stage	阶段		4
 stall	停顿		4
 static library	静态库		1
 static random access memory (SRAM)	静态随机访问存储器		1
 static variable	静态变量		1
+storage technology	存储技术	A 片	6
 store buffer	存储缓冲	F 片	5
+supercell	超级单元	A 片	6
 superscalar	超标量	C 片	1
+synchronous DRAM (SDRAM)	同步 DRAM	A 片	6
 system call	系统调用		1
 system software	系统软件		1
+tag bit	标记位	D 片	6
 text file	文本文件		1
+thrashing	抖动	D 片	6
 thread	线程		1
 thread-level concurrency	线程级并发	C 片	1
 thread-level parallelism	线程级并行	C 片	1
 throughput	吞吐量		4
 throughput bound	吞吐量界限	B 片	5
 time-sharing	分时	C 片	1
+track	磁道	A 片	6
+track density	磁道密度	A 片	6
+translation lookaside buffer (TLB)	转换后备缓冲器	D 片	6
+unified cache	统一高速缓存	E 片	6
 uniprocessor	单处理器		1
 user stack	用户栈	C 片	1
+valid bit	有效位	D 片	6
 vector data type	向量数据类型	C 片	1
+video RAM (VRAM)	视频 RAM	A 片	6
 virtual address space	虚拟地址空间		1
 virtual machine	虚拟机	C 片	1
 virtual memory	虚拟内存		1
@@ -184,5 +251,11 @@ word size	字长		1
 word-level	字级		4
 World Wide Web	万维网	C 片	1
 wrapper function	包装函数	F 片	5
+write buffer	写缓冲区	E 片	6
+write hit	写命中	E 片	6
+write miss	写缺失	E 片	6
+write-allocate	写分配	E 片	6
+write-back	写回	E 片	6
 write-only	只写	C 片	5
+write-through	写直达	E 片	6
 write/read dependency	写/读依赖	F 片	5
