@@ -1,6 +1,7 @@
 en	zh	note	chapter
 abstraction	抽象		1
 adapter	适配器		1
+address-space layout randomization	地址空间布局随机化	C 片	7
 Amdahl's law	阿姆达尔定律	C 片	1
 application program	应用程序		1
 application program interface (API)	应用程序接口	C 片	1
@@ -16,6 +17,7 @@ average load	平均负载	F 片	5
 bigram	二元组	F 片	5
 binary file	二进制文件		1
 bit	比特		1
+block	块	B 片	6
 block offset bit	块偏移位	D 片	6
 bounds checking	边界检查	B 片	5
 branch prediction	分支预测		4
@@ -63,18 +65,22 @@ data forwarding	数据转发		4
 data hazard	数据冒险		4
 data word	数据字		4
 data-flow graph	数据流图	C 片	5
+demangling	反名称修饰	A 片	7
 direct memory access (DMA)	直接内存访问		1
 direct-mapped cache	直接映射高速缓存	D 片	6
 dirty bit	脏位	E 片	6
+disk controller	磁盘控制器	B 片	6
 disk drive	磁盘驱动器	A 片	6
 display device	显示设备		1
 double data-rate synchronous DRAM (DDR SDRAM)	双倍数据速率同步 DRAM	A 片	6
 dual inline memory module (DIMM)	双列直插内存模块	A 片	6
 dynamic library	动态库		1
+dynamic linker	动态链接器	C 片	7
 dynamic linking	动态链接	C 片	1
 dynamic random access memory (DRAM)	动态随机存取存储器		1
 E-way set associative cache	E 路组相联高速缓存	D 片	6
 electrically erasable PROM (EEPROM)	电可擦除 PROM	A 片	6
+ELF header	ELF 头	A 片	7
 erasable programmable ROM (EPROM)	可擦除可编程 ROM	A 片	6
 excepting instruction	异常指令		4
 exception	异常		4
@@ -85,16 +91,20 @@ executable object file	可执行目标文件		1
 executable object program	可执行目标程序		1
 execution unit	执行单元	B 片	5
 extended data out DRAM (EDO DRAM)	扩展数据输出 DRAM	A 片	6
+external symbol	外部符号	A 片	7
 fast page mode DRAM (FPM DRAM)	快页模式 DRAM	A 片	6
 file	文件		1
 firmware	固件	A 片	6
 flash memory	闪存	A 片	6
+flash translation layer	闪存转换层	B 片	6
 flush	冲刷	C 片	5
 forwarding	转发		4
 fully associative cache	全相联高速缓存	D 片	6
 fully pipelined	完全流水线化	C 片	5
 functional unit	功能单元	C 片	5
 gap	间隙	A 片	6
+global offset table	全局偏移表	C 片	7
+global offset table (GOT)	全局偏移表	C 片	7
 global variable	全局变量		1
 hardware	硬件		1
 hardware control language	硬件控制语言		4
@@ -109,9 +119,12 @@ header file	头文件		1
 heap	堆		1
 hit rate	命中率	E 片	6
 hit time	命中时间	E 片	6
+host bus adapter	主机总线适配器	B 片	6
 hyperthreading	超线程	C 片	1
 i-cache	指令高速缓存	E 片	6
 I/O bridge	I/O 桥	A 片	6
+I/O bus	I/O 总线	B 片	6
+I/O port	I/O 端口	B 片	6
 identity element	单位元素	B 片	5
 input/output (I/O)	输入/输出		1
 instruction cache	指令高速缓存	B 片	5
@@ -123,20 +136,25 @@ instruction-level parallelism	指令级并行	C 片	1
 instrumentation code	插桩代码	F 片	5
 integrated circuit	集成电路	C 片	1
 interval counting	间隔计数	F 片	5
+IOPS	每秒 I/O 操作数	B 片	6
 issue time	发射时间	C 片	5
 kernel	内核		1
 kernel virtual memory	内核虚拟内存	C 片	1
 latency	延迟		4
 latency bound	延迟界限	B 片	5
+lazy binding	延迟绑定	C 片	7
 least frequently used (LFU)	最不经常使用	D 片	6
 least recently used (LRU)	最近最少使用	D 片	6
 linker	链接器		1
+linking	链接	A 片	7
 load interlock	加载互锁		4
 load/store architecture	加载/存储体系结构		4
 load/use hazard	加载/使用冒险		4
+loader	加载器	A 片	7
 locality	局部性		1
 logic gate	逻辑门		4
 logic synthesis	逻辑综合		4
+logical block	逻辑块	B 片	6
 loop register	循环寄存器	C 片	5
 machine instruction	机器指令		1
 main memory	主存		1
@@ -146,6 +164,7 @@ memory element	存储元件		4
 memory hierarchy	存储器层次结构		1
 memory module	内存模块	A 片	6
 memory mountain	存储器山	E 片	6
+memory-mapped I/O	内存映射 I/O	B 片	6
 microarchitecture	微体系结构		1
 microoperation	微操作	C 片	5
 misprediction penalty	预测错误惩罚	E 片	5
@@ -154,16 +173,20 @@ miss rate	缺失率	E 片	6
 motherboard	主板		1
 multi-threading	多线程		1
 multicore	多核		1
+multiple zone recording	多区记录	B 片	6
 multiplexor	多路选择器		4
 multiprocessing	多处理	C 片	1
 multiprocessor	多处理器		1
+name mangling	名称修饰	A 片	7
 network adapter	网络适配器	C 片	1
 no-write-allocate	非写分配	E 片	6
 nonvolatile memory	非易失性存储器	A 片	6
 object file	目标文件		1
+object module	目标模块	A 片	7
 operating system	操作系统		1
 overhead	开销		1
 padding	填充	D 片	6
+page	页	B 片	6
 parallelism	并行	C 片	1
 pipeline	流水线		4
 pipeline control	流水线控制		4
@@ -171,39 +194,55 @@ pipeline control logic	流水线控制逻辑		4
 pipeline register	流水线寄存器		4
 pipelining	流水线	C 片	1
 platter	盘片	A 片	6
+position-independent code	位置无关代码	C 片	7
 preprocessor	预处理器		1
 primary input	主输入		4
+procedure linkage table	过程链接表	C 片	7
+procedure linkage table (PLT)	过程链接表	C 片	7
 process	进程		1
 program code and data	程序代码和数据		1
 program counter (PC)	程序计数器		1
+program header table	程序头表	C 片	7
 program profiling	程序剖析	F 片	5
 program register	程序寄存器		4
 programmable ROM (PROM)	可编程 ROM	A 片	6
+pseudosection	伪节	A 片	7
 random access memory	随机存取存储器		4
 read bandwidth	读带宽	E 片	6
 read throughput	读吞吐量	E 片	6
 read-only	只读	C 片	5
 read-only memory (ROM)	只读存储器	A 片	6
 recording density	记录密度	A 片	6
+recording zone	记录区	B 片	6
 register	寄存器		1
 register file	寄存器文件		1
 register renaming	寄存器重命名	C 片	5
 register spilling	寄存器溢出	E 片	5
+relocatable object file	可重定位目标文件	A 片	7
 relocatable object program	可重定位目标程序		1
+relocation	重定位	A 片	7
+relocation entry	重定位条目	A 片	7
 retire	退休	C 片	5
 retirement unit	退休单元	C 片	5
 rotating disk	旋转磁盘	A 片	6
+rotational latency	旋转延迟	B 片	6
 row access strobe (RAS)	行访问选通	A 片	6
 row buffer	行缓冲区	A 片	6
 run-time heap	运行时堆		1
+section	节	A 片	7
+section header table	节头部表	A 片	7
 sector	扇区	A 片	6
+seek	寻道	B 片	6
+seek time	寻道时间	B 片	6
 self-modifying code	自修改代码		4
+separate compilation	分离编译	A 片	7
 sequential circuit	时序电路		4
 sequential implementation	顺序实现		4
 set associative cache	组相联高速缓存	D 片	6
 set index bit	组索引位	D 片	6
 set membership	集合成员关系		4
 shared library	共享库	C 片	1
+shared object file	共享目标文件	A 片	7
 simultaneous multi-threading	同时多线程	C 片	1
 single-instruction, multiple-data (SIMD)	单指令、多数据（SIMD）	C 片	1
 single-precision floating-point numbers	单精度浮点数	C 片	1
@@ -216,12 +255,17 @@ spindle	主轴	A 片	6
 stage	阶段		4
 stall	停顿		4
 static library	静态库		1
+static linker	静态链接器	A 片	7
 static random access memory (SRAM)	静态随机访问存储器		1
 static variable	静态变量		1
 storage technology	存储技术	A 片	6
 store buffer	存储缓冲	F 片	5
+strong symbol	强符号	A 片	7
 supercell	超级单元	A 片	6
 superscalar	超标量	C 片	1
+symbol	符号	A 片	7
+symbol resolution	符号解析	A 片	7
+symbol table	符号表	A 片	7
 synchronous DRAM (SDRAM)	同步 DRAM	A 片	6
 system call	系统调用		1
 system software	系统软件		1
@@ -236,6 +280,7 @@ throughput bound	吞吐量界限	B 片	5
 time-sharing	分时	C 片	1
 track	磁道	A 片	6
 track density	磁道密度	A 片	6
+transfer time	传送时间	B 片	6
 translation lookaside buffer (TLB)	转换后备缓冲器	D 片	6
 unified cache	统一高速缓存	E 片	6
 uniprocessor	单处理器		1
@@ -246,6 +291,8 @@ video RAM (VRAM)	视频 RAM	A 片	6
 virtual address space	虚拟地址空间		1
 virtual machine	虚拟机	C 片	1
 virtual memory	虚拟内存		1
+weak symbol	弱符号	A 片	7
+wear-leveling	磨损均衡	B 片	6
 word	字		1
 word size	字长		1
 word-level	字级		4
