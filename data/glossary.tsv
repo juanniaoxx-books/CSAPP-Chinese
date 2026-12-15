@@ -5,6 +5,7 @@ address-space layout randomization	地址空间布局随机化	C 片	7
 Amdahl's law	阿姆达尔定律	C 片	1
 application program	应用程序		1
 application program interface (API)	应用程序接口	C 片	1
+archive	存档文件	B 片	7
 areal density	面密度	A 片	6
 arithmetic/logic unit (ALU)	算术/逻辑单元		1
 assembler	汇编器		1
