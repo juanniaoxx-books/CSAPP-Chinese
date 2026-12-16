@@ -12,6 +12,7 @@ import re
 import shutil
 from pathlib import Path
 
+import markdown
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,6 +30,21 @@ CAPONLY_RE = re.compile(r'^(?P<indent>[ ]{0,8})\*(?P<cap>图\s*\d+\.\d+[^*\n]*)\
 TABLE_RE = re.compile(r'^[ \t]*\|?[\s:|-]*-{3,}[\s:|-]*$')
 SEC_RE = re.compile(r'^\d+\.\d+')
 FENCE = chr(96) * 3
+
+
+CAPTION_MD = markdown.Markdown(
+    extensions=["pymdownx.arithmatex"],
+    extension_configs={"pymdownx.arithmatex": {"generic": True}},
+)
+
+
+def render_caption(text):
+    """渲染图题中的行内代码与公式，返回可放进 figcaption 的 HTML。"""
+    rendered = CAPTION_MD.convert(text).strip()
+    CAPTION_MD.reset()
+    if rendered.startswith("<p>") and rendered.endswith("</p>"):
+        rendered = rendered[3:-4]
+    return rendered
 
 
 def load_book():
@@ -105,11 +121,11 @@ def transform_chapter(ch):
                 raw_src = m.group("src")
                 src_path = raw_src if raw_src.startswith(("http://", "https://", "/")) else "../../" + raw_src
                 indent = m.group("indent") or ""
-                alt = html.escape(m.group("alt"), quote=True)
+                alt = html.escape(re.sub(r"`([^`]*)`", r"\1", m.group("alt")), quote=True)
                 out.append(indent + '<figure class="book-figure">')
                 out.append(indent + '  <img class="zoomable" src="%s" alt="%s" loading="lazy" decoding="async">' % (src_path, alt))
                 if cap:
-                    out.append(indent + "  <figcaption>%s</figcaption>" % html.escape(cap))
+                    out.append(indent + "  <figcaption>%s</figcaption>" % render_caption(cap))
                 out.append(indent + "</figure>")
                 i = (cap_line + 1) if cap_line is not None else i + 1
                 continue
@@ -117,7 +133,7 @@ def transform_chapter(ch):
             cm = CAPONLY_RE.match(line)
             if cm:
                 indent = cm.group("indent") or ""
-                out.append(indent + '<p class="book-caption">%s</p>' % html.escape(cm.group("cap").strip()))
+                out.append(indent + '<p class="book-caption">%s</p>' % render_caption(cm.group("cap").strip()))
                 i += 1
                 continue
 
