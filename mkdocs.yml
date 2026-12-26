@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -76,15 +77,94 @@ nav:
   - 导览　计算机系统漫游:
       - 第 1 章　计算机系统漫游: chapters/ch01.md
   - 第1卷　程序结构与执行:
-      - 第 2 章　信息的表示与处理: chapters/ch02.md
-      - 第 3 章　程序的机器级表示: chapters/ch03.md
-      - 第 4 章　处理器体系结构: chapters/ch04.md
-      - 第 5 章　优化程序性能: chapters/ch05.md
-      - 第 6 章　存储器层次结构: chapters/ch06.md
+      - 第 2 章　信息的表示与处理:
+          - "章首与导读": chapters/ch02/index.md
+          - "2.1 信息存储": chapters/ch02/21-信息存储.md
+          - "2.2 整数的表示": chapters/ch02/22-整数的表示.md
+          - "2.3 整数运算": chapters/ch02/23-整数运算.md
+          - "2.4 浮点": chapters/ch02/24-浮点.md
+          - "2.5 小结": chapters/ch02/25-小结.md
+          - "文献注记": chapters/ch02/文献注记.md
+      - 第 3 章　程序的机器级表示:
+          - "章首与导读": chapters/ch03/index.md
+          - "3.1 历史观点": chapters/ch03/31-历史观点.md
+          - "3.2 程序编码": chapters/ch03/32-程序编码.md
+          - "3.3 数据格式": chapters/ch03/33-数据格式.md
+          - "3.4 访问信息": chapters/ch03/34-访问信息.md
+          - "3.5 算术和逻辑运算": chapters/ch03/35-算术和逻辑运算.md
+          - "3.6 控制": chapters/ch03/36-控制.md
+          - "3.7 过程": chapters/ch03/37-过程.md
+          - "3.8 数组分配和访问": chapters/ch03/38-数组分配和访问.md
+          - "3.9 异构数据结构": chapters/ch03/39-异构数据结构.md
+          - "3.10 在机器级程序中把控制与数据结合起来": chapters/ch03/310-在机器级程序中把控制与数据结合起来.md
+          - "3.11 浮点代码": chapters/ch03/311-浮点代码.md
+          - "3.12 小结": chapters/ch03/312-小结.md
+          - "文献注记": chapters/ch03/文献注记.md
+      - 第 4 章　处理器体系结构:
+          - "章首与导读": chapters/ch04/index.md
+          - "4.1 Y86-64 指令集体系结构": chapters/ch04/41-y86-64-指令集体系结构.md
+          - "4.2 逻辑设计与硬件控制语言 HCL": chapters/ch04/42-逻辑设计与硬件控制语言-hcl.md
+          - "4.3 Y86-64 的顺序实现": chapters/ch04/43-y86-64-的顺序实现.md
+          - "4.4 流水线的一般原理": chapters/ch04/44-流水线的一般原理.md
+          - "4.5 流水线化的 Y86-64 实现": chapters/ch04/45-流水线化的-y86-64-实现.md
+          - "4.6 小结": chapters/ch04/46-小结.md
+          - "文献注记": chapters/ch04/文献注记.md
+      - 第 5 章　优化程序性能:
+          - "章首与导读": chapters/ch05/index.md
+          - "5.1 优化编译器的能力与局限": chapters/ch05/51-优化编译器的能力与局限.md
+          - "5.2 表达程序性能": chapters/ch05/52-表达程序性能.md
+          - "5.3 程序示例": chapters/ch05/53-程序示例.md
+          - "5.4 消除循环的低效率": chapters/ch05/54-消除循环的低效率.md
+          - "5.5 减少过程调用": chapters/ch05/55-减少过程调用.md
+          - "5.6 消除不必要的内存引用": chapters/ch05/56-消除不必要的内存引用.md
+          - "5.7 理解现代处理器": chapters/ch05/57-理解现代处理器.md
+          - "5.8 循环展开": chapters/ch05/58-循环展开.md
+          - "5.9 提高并行性": chapters/ch05/59-提高并行性.md
+          - "5.10 合并代码优化结果总结": chapters/ch05/510-合并代码优化结果总结.md
+          - "5.11 一些限制因素": chapters/ch05/511-一些限制因素.md
+          - "5.12 理解内存性能": chapters/ch05/512-理解内存性能.md
+          - "5.13 现实世界中的性能改进技术": chapters/ch05/513-现实世界中的性能改进技术.md
+          - "5.14 识别并消除性能瓶颈": chapters/ch05/514-识别并消除性能瓶颈.md
+          - "5.15 小结": chapters/ch05/515-小结.md
+          - "文献注记": chapters/ch05/文献注记.md
+      - 第 6 章　存储器层次结构:
+          - "章首与导读": chapters/ch06/index.md
+          - "6.1 存储技术": chapters/ch06/61-存储技术.md
+          - "6.2 局部性": chapters/ch06/62-局部性.md
+          - "6.3 存储器层次结构": chapters/ch06/63-存储器层次结构.md
+          - "6.4 高速缓存存储器": chapters/ch06/64-高速缓存存储器.md
+          - "6.5 编写高速缓存友好的代码": chapters/ch06/65-编写高速缓存友好的代码.md
+          - "6.6 综合：高速缓存对程序性能的影响": chapters/ch06/66-综合高速缓存对程序性能的影响.md
+          - "6.7 小结": chapters/ch06/67-小结.md
+          - "文献注记": chapters/ch06/文献注记.md
   - 第2卷　在系统上运行程序:
       - 第 7 章　链接: chapters/ch07.md
-      - 第 8 章　异常控制流: chapters/ch08.md
-      - 第 9 章　虚拟内存: chapters/ch09.md
+      - 第 8 章　异常控制流:
+          - "章首与导读": chapters/ch08/index.md
+          - "8.1 异常": chapters/ch08/81-异常.md
+          - "8.2 进程": chapters/ch08/82-进程.md
+          - "8.3 系统调用错误处理": chapters/ch08/83-系统调用错误处理.md
+          - "8.4 进程控制": chapters/ch08/84-进程控制.md
+          - "8.5 信号": chapters/ch08/85-信号.md
+          - "8.6 非局部跳转": chapters/ch08/86-非局部跳转.md
+          - "8.7 操作进程的工具": chapters/ch08/87-操作进程的工具.md
+          - "8.8 小结": chapters/ch08/88-小结.md
+          - "文献注记": chapters/ch08/文献注记.md
+      - 第 9 章　虚拟内存:
+          - "章首与导读": chapters/ch09/index.md
+          - "9.1 物理寻址和虚拟寻址": chapters/ch09/91-物理寻址和虚拟寻址.md
+          - "9.2 地址空间": chapters/ch09/92-地址空间.md
+          - "9.3 虚拟内存作为缓存的工具": chapters/ch09/93-虚拟内存作为缓存的工具.md
+          - "9.4 虚拟内存作为内存管理的工具": chapters/ch09/94-虚拟内存作为内存管理的工具.md
+          - "9.5 虚拟内存作为内存保护的工具": chapters/ch09/95-虚拟内存作为内存保护的工具.md
+          - "9.6 地址翻译": chapters/ch09/96-地址翻译.md
+          - "9.7 案例分析：Intel Core i7/Linux 内存系统": chapters/ch09/97-案例分析intel-core-i7linux-内存系统.md
+          - "9.8 内存映射": chapters/ch09/98-内存映射.md
+          - "9.9 动态内存分配": chapters/ch09/99-动态内存分配.md
+          - "9.10 垃圾回收": chapters/ch09/910-垃圾回收.md
+          - "9.11 C 程序中的常见内存相关错误": chapters/ch09/911-c-程序中的常见内存相关错误.md
+          - "9.12 小结": chapters/ch09/912-小结.md
+          - "文献注记": chapters/ch09/文献注记.md
   - 第3卷　程序间的交互与通信:
       - 第 10 章　系统级 I/O: chapters/ch10.md
       - 第 11 章　网络编程: chapters/ch11.md
@@ -127,4 +207,5 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
